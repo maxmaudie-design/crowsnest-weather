@@ -1,9 +1,9 @@
 {
   "date": "2026-11-28",
-  "max_gust_kmh": null,
-  "max_gust_time": null,
-  "max_wind_kmh": 9,
-  "max_wind_time": "23:39 UTC",
+  "max_gust_kmh": 34,
+  "max_gust_time": "03:55 UTC",
+  "max_wind_kmh": 23,
+  "max_wind_time": "03:55 UTC",
   "high_temp": 1.9,
   "high_temp_time": "23:39 UTC",
   "low_temp": -0.7,
