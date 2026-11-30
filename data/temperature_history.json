@@ -29,13 +29,8 @@
       "date": "2026-11-23",
       "high": 1.3,
       "low": -10.5
-    },
-    {
-      "date": "2026-11-22",
-      "high": -6.5,
-      "low": -17.1
     }
   ],
-  "last_updated": "2026-11-29T20:56:36.491153Z",
+  "last_updated": "2026-11-30T02:21:18.562115Z",
   "source": "Environment Canada MSC Datamart - Station 3051R4R"
 }

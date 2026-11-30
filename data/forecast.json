@@ -1,45 +1,38 @@
 {
-  "fetched_at": "2026-11-29T20:56:36.793865+00:00",
+  "fetched_at": "2026-11-30T02:21:18.788763+00:00",
   "forecast": [
     {
-      "day": "Sunday",
-      "condition": "Mainly cloudy",
-      "icon": "\u2601\ufe0f",
-      "high": null,
-      "low": -4
-    },
-    {
       "day": "Monday",
-      "condition": "Snow. Temperature steady near minus 4",
+      "condition": "Snow. Temperature steady near minus 3",
       "icon": "\u2744\ufe0f",
       "high": null,
-      "low": -4
+      "low": null
     },
     {
       "day": "Tuesday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
-      "high": 6,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "high": null,
       "low": 0
     },
     {
       "day": "Wednesday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
       "high": null,
-      "low": null
+      "low": 0
     },
     {
       "day": "Thursday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": null,
+      "high": 6,
       "low": -5
     },
     {
       "day": "Friday",
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
       "high": null,
       "low": -6
     },
