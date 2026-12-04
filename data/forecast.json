@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-04T08:55:31.909553+00:00",
+  "fetched_at": "2026-12-04T17:32:33.677603+00:00",
   "forecast": [
     {
       "day": "Friday",
-      "condition": "Chance of flurries",
+      "condition": "Snow",
       "icon": "\u2744\ufe0f",
       "high": 0,
-      "low": -4
+      "low": -5
     },
     {
       "day": "Saturday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": null,
-      "low": -4
+      "low": -3
     },
     {
       "day": "Sunday",
@@ -27,17 +27,24 @@
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": null,
-      "low": -7
-    },
-    {
-      "day": "Tuesday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
-      "high": null,
       "low": -1
     },
     {
+      "day": "Tuesday",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "high": null,
+      "low": null
+    },
+    {
       "day": "Wednesday",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
+      "high": null,
+      "low": -2
+    },
+    {
+      "day": "Thursday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
       "high": null,
