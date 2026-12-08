@@ -4,8 +4,8 @@
   "max_gust_time": "11:20 UTC",
   "max_wind_kmh": 32,
   "max_wind_time": "11:20 UTC",
-  "high_temp": -1.6,
-  "high_temp_time": "11:20 UTC",
+  "high_temp": 0.1,
+  "high_temp_time": "00:35 UTC",
   "low_temp": -1.6,
   "low_temp_time": "11:20 UTC"
 }
