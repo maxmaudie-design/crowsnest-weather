@@ -1,25 +1,18 @@
 {
-  "fetched_at": "2026-12-11T19:13:41.460561+00:00",
+  "fetched_at": "2026-12-12T10:06:33.643927+00:00",
   "forecast": [
     {
-      "day": "Friday",
-      "condition": "A few flurries. Temperature falling to minus 3 this afternoon",
-      "icon": "\u2744\ufe0f",
-      "high": null,
-      "low": -10
-    },
-    {
       "day": "Saturday",
-      "condition": "Mainly sunny",
-      "icon": "\u2600\ufe0f",
-      "high": -2,
-      "low": -7
+      "condition": "Chance of flurries",
+      "icon": "\u2744\ufe0f",
+      "high": -3,
+      "low": -8
     },
     {
       "day": "Sunday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": -2,
+      "high": -1,
       "low": -7
     },
     {
@@ -40,8 +33,8 @@
       "day": "Wednesday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": -2,
-      "low": -6
+      "high": -3,
+      "low": -5
     },
     {
       "day": "Thursday",
