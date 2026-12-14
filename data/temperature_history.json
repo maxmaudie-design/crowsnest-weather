@@ -1,6 +1,11 @@
 {
   "daily_records": [
     {
+      "date": "2026-12-13",
+      "high": -1.7,
+      "low": -12.2
+    },
+    {
       "date": "2026-12-12",
       "high": -3.7,
       "low": -19.6
@@ -31,6 +36,6 @@
       "low": -1.9
     }
   ],
-  "last_updated": "2026-12-14T05:44:37.862696Z",
+  "last_updated": "2026-12-14T23:29:19.430089Z",
   "source": "Environment Canada MSC Datamart - Station 3051R4R"
 }
