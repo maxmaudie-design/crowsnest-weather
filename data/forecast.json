@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-17T13:10:55.899694+00:00",
+  "fetched_at": "2026-12-17T18:22:18.942741+00:00",
   "forecast": [
     {
       "day": "Thursday",
-      "condition": "Chance of flurries",
-      "icon": "\u2744\ufe0f",
+      "condition": "Mainly sunny",
+      "icon": "\u2600\ufe0f",
       "high": null,
       "low": 0
     },
