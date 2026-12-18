@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-18T13:40:15.253477+00:00",
+  "fetched_at": "2026-12-18T18:22:02.472090+00:00",
   "forecast": [
     {
       "day": "Friday",
-      "condition": "Flurries or rain showers",
+      "condition": "A few rain showers or flurries",
       "icon": "\ud83c\udf27\ufe0f",
-      "high": 8,
+      "high": 6,
       "low": -3
     },
     {
