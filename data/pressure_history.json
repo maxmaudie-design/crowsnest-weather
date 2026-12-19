@@ -2492,17 +2492,12 @@
       "date": "2026-12-18",
       "min_kpa": 100.6,
       "max_kpa": 101.0,
-      "last_kpa": 100.8,
+      "last_kpa": 101.0,
       "last_tendency": "rising",
-      "readings": 3
+      "readings": 4
     }
   ],
   "hourly_readings": [
-    {
-      "hour": "2026-11-20T17:00:00Z",
-      "kpa": 101.6,
-      "tendency": "rising"
-    },
     {
       "hour": "2026-11-20T23:00:00Z",
       "kpa": 101.6,
@@ -2857,9 +2852,14 @@
       "hour": "2026-12-18T22:00:00Z",
       "kpa": 100.8,
       "tendency": "rising"
+    },
+    {
+      "hour": "2026-12-19T01:00:00Z",
+      "kpa": 101.0,
+      "tendency": "rising"
     }
   ],
-  "last_updated": "2026-12-18T22:12:16.912277Z",
+  "last_updated": "2026-12-19T01:15:22.269350Z",
   "source": "Environment Canada RSS - Crowsnest Pass (MSLP kPa)",
   "note": "Mean sea level pressure. Recording started Feb 2026."
 }
