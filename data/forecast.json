@@ -1,43 +1,50 @@
 {
-  "fetched_at": "2026-12-20T06:49:31.238489+00:00",
+  "fetched_at": "2026-12-20T12:54:54.570067+00:00",
   "forecast": [
     {
       "day": "Sunday",
-      "condition": "Snow at times heavy",
+      "condition": "Snow",
       "icon": "\u2744\ufe0f",
-      "high": -5,
-      "low": -9
+      "high": -2,
+      "low": -10
     },
     {
       "day": "Monday",
-      "condition": "Periods of snow",
+      "condition": "Snow at times heavy. Temperature steady near minus 10",
       "icon": "\u2744\ufe0f",
-      "high": -7,
-      "low": -12
+      "high": null,
+      "low": -11
     },
     {
       "day": "Tuesday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
-      "high": -10,
-      "low": -13
+      "condition": "Cloudy",
+      "icon": "\u2601\ufe0f",
+      "high": -9,
+      "low": -14
     },
     {
       "day": "Wednesday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "high": -9,
-      "low": -11
+      "high": -8,
+      "low": -10
     },
     {
       "day": "Thursday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": -2,
-      "low": -4
+      "high": -6,
+      "low": -6
     },
     {
       "day": "Friday",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
+      "high": -1,
+      "low": -6
+    },
+    {
+      "day": "Saturday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
       "high": 0,
