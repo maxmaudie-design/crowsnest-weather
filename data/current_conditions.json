@@ -1,27 +1,26 @@
 {
-  "timestamp": "2026-12-20T12:54:54.256988Z",
+  "timestamp": "2026-12-20T17:32:28.968584Z",
   "source": "Environment Canada",
   "location": "Crowsnest Pass, AB",
   "conditions": {
-    "temperature": -12.8,
+    "temperature": -11.2,
     "pressure_kpa": 101.4,
     "pressure_tendency": "falling",
     "humidity_percent": 87,
-    "dewpoint": -14.5,
+    "dewpoint": -13.0,
     "wind_speed_kmh": 0,
     "wind_direction": "CALM",
-    "condition": "Snow",
-    "forecast_gust_kmh": 40
+    "condition": "Snow"
   },
   "daily_stats": {
     "date": "2026-12-20",
     "max_gust_kmh": null,
     "max_gust_time": null,
-    "high_temp": -12.8,
-    "high_temp_time": "12:54 UTC",
+    "high_temp": -11.2,
+    "high_temp_time": "17:32 UTC",
     "low_temp": -12.8,
     "low_temp_time": "12:54 UTC"
   },
-  "observation_time": "2026-12-20T12:00:00Z",
-  "fetch_time_utc": "2026-12-20T12:54:54.256994Z"
+  "observation_time": "2026-12-20T17:00:00Z",
+  "fetch_time_utc": "2026-12-20T17:32:28.968591Z"
 }
