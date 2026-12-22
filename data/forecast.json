@@ -1,46 +1,46 @@
 {
-  "fetched_at": "2026-12-21T09:41:49.678754+00:00",
+  "fetched_at": "2026-12-22T01:41:10.328900+00:00",
   "forecast": [
     {
-      "day": "Monday",
-      "condition": "Snow. Temperature falling to minus 11 in the afternoon",
-      "icon": "\u2744\ufe0f",
-      "high": null,
-      "low": null
-    },
-    {
       "day": "Tuesday",
-      "condition": "Cloudy",
-      "icon": "\u2601\ufe0f",
-      "high": -9,
-      "low": -15
+      "condition": "Clearing",
+      "icon": "\u2600\ufe0f",
+      "high": -8,
+      "low": -12
     },
     {
       "day": "Wednesday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "high": -8,
-      "low": -10
+      "high": -5,
+      "low": -4
     },
     {
       "day": "Thursday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": -3,
-      "low": -7
+      "high": 0,
+      "low": -3
     },
     {
       "day": "Friday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
       "high": -1,
-      "low": -7
+      "low": -6
     },
     {
       "day": "Saturday",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "high": null,
+      "low": -5
+    },
+    {
+      "day": "Sunday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
-      "high": 0,
+      "high": null,
       "low": null
     }
   ]
