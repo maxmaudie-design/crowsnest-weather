@@ -1,43 +1,50 @@
 {
-  "fetched_at": "2026-12-24T05:22:46.747763+00:00",
+  "fetched_at": "2026-12-24T12:38:07.549871+00:00",
   "forecast": [
     {
       "day": "Thursday",
-      "condition": "Blowing snow. Temperature steady near minus 1",
+      "condition": "Blowing snow",
       "icon": "\u2744\ufe0f",
-      "high": null,
-      "low": -5
+      "high": 0,
+      "low": -4
     },
     {
       "day": "Friday",
-      "condition": "Sunny",
+      "condition": "Mainly sunny",
       "icon": "\u2600\ufe0f",
       "high": -1,
-      "low": -5
+      "low": -3
     },
     {
       "day": "Saturday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": 0,
-      "low": 0
+      "low": -2
     },
     {
       "day": "Sunday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": null,
-      "low": -7
+      "low": -3
     },
     {
       "day": "Monday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "high": 0,
-      "low": -7
+      "high": null,
+      "low": -2
     },
     {
       "day": "Tuesday",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "high": null,
+      "low": -4
+    },
+    {
+      "day": "Wednesday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
       "high": null,
