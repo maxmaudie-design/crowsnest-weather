@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T12:38:07.549871+00:00",
+  "fetched_at": "2026-12-24T19:13:19.474436+00:00",
   "forecast": [
     {
       "day": "Thursday",
@@ -10,8 +10,8 @@
     },
     {
       "day": "Friday",
-      "condition": "Mainly sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
       "high": -1,
       "low": -3
     },
