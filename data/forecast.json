@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-25T10:38:55.243583+00:00",
+  "fetched_at": "2026-12-25T17:22:43.455881+00:00",
   "forecast": [
     {
       "day": "Friday",
-      "condition": "Clearing",
+      "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": 0,
       "low": -4
