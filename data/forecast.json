@@ -1,43 +1,50 @@
 {
-  "fetched_at": "2026-12-26T08:29:49.358212+00:00",
+  "fetched_at": "2026-12-26T15:05:20.074128+00:00",
   "forecast": [
     {
       "day": "Saturday",
-      "condition": "Mainly sunny",
-      "icon": "\u2600\ufe0f",
-      "high": 0,
-      "low": null
+      "condition": "Mainly cloudy",
+      "icon": "\u2601\ufe0f",
+      "high": null,
+      "low": -2
     },
     {
       "day": "Sunday",
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
       "high": null,
-      "low": -2
+      "low": 0
     },
     {
       "day": "Monday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "high": 7,
-      "low": -3
+      "high": 6,
+      "low": -6
     },
     {
       "day": "Tuesday",
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "high": null,
-      "low": -5
+      "low": -7
     },
     {
       "day": "Wednesday",
-      "condition": "A mix of sun and cloud",
-      "icon": "\ud83c\udf28\ufe0f",
-      "high": null,
-      "low": -2
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "high": 0,
+      "low": -4
     },
     {
       "day": "Thursday",
+      "condition": "A mix of sun and cloud",
+      "icon": "\ud83c\udf28\ufe0f",
+      "high": null,
+      "low": -5
+    },
+    {
+      "day": "Friday",
       "condition": "A mix of sun and cloud",
       "icon": "\ud83c\udf28\ufe0f",
       "high": null,
